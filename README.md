@@ -6,6 +6,10 @@ react (like/fire); admins moderate comments (pin/delete). Passwords are
 owned by Supabase Auth (bcrypt hashing); the Python API never stores
 credentials.
 
+**[Try the demo](https://lllllllliil.github.io/fieldnotes-web-app/demo.html)**: sample data, no account, everything runs in the page.
+
+![Fieldnotes demo: the list of entries with search and tags](docs/demo.webp)
+
 ## Stack
 - Backend: FastAPI (`backend/`)
 - DB + Auth: Supabase (Postgres + Auth + Storage)
@@ -17,7 +21,7 @@ credentials.
    `supabase/migration_003_comments.sql`.
 2. Backend env:
    ```
-   cd blog-portfolio/backend
+   cd backend
    uv venv
    uv pip install -r requirements.txt
    cp .env.example .env
